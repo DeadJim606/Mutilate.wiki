@@ -20,7 +20,7 @@ An array of [Action] objects, containing these parameters:
 So, roll through [Actions], return the first object where all parameters are met.  Rinse & repeat
 
 
-Current matrix:
+Current matrix (Really hard to format in this wiki...bear with me)
 
 Spell	Priority	Min CP	Max CP	Min Energy	Max Energy	Charges Avail	Talent	With Buff	Debuff Maintain	Within	Unless Buffed	
 	
