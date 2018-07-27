@@ -3,19 +3,19 @@ Just a concept...
 This matrix, or something like it, should allow for faster Rotation logic updates as well as user-configurable setups.
 
 An array of [Action] objects, containing these parameters:
-[Spell]
-[Priority]
-[Min Combo Points]
-[Max Combo Points]
-[Min Energy]
-[Max Energy]
-[Charges Avail]
-[Talent selected]
-[Current Buff] (Will need to support multiple)
-[Target Debuff] (Will need either/or logic)
-[Target Debuff expiring within (seconds)] (Will need to handle a dynamic value based on CP investment at application)
-[Unless Buffed with]
-[Gear]
+* [Spell]
+* [Priority]
+* [Min Combo Points]
+* [Max Combo Points]
+* [Min Energy]
+* [Max Energy]
+* [Charges Avail]
+* [Talent selected]
+* [Current Buff] (Will need to support multiple)
+* [Target Debuff] (Will need either/or logic)
+* [Target Debuff expiring within (seconds)] (Will need to handle a dynamic value based on CP investment at application)
+* [Unless Buffed with]
+* [Gear]
 
 So, roll through [Actions], return the first object where all parameters are met.  Rinse & repeat
 
@@ -23,7 +23,9 @@ So, roll through [Actions], return the first object where all parameters are met
 Current matrix:
 
 Spell	Priority	Min CP	Max CP	Min Energy	Max Energy	Charges Avail	Talent	With Buff	Debuff Maintain	Within	Unless Buffed	
-												
+	
+***
+											
 Rupture	1	4		25								
 Rupture	2	1		25					Rupture	7	Nightstalker	
 Vendetta	3	0		0	80							
